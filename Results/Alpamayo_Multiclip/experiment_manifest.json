@@ -1,0 +1,25 @@
+{
+    "model": "Alpamayo R2",
+    "dataset": "Physical AI/AVDI",
+    "clips_requested": 10,
+    "clips_successful": 10,
+    "conditions": {
+        "baseline": 0,
+        "gaussian_5": 5,
+        "gaussian_10": 10
+    },
+    "seeds": [
+        1,
+        2,
+        3,
+        42
+    ],
+    "trajectories_per_inference": 5,
+    "noise_seed": 42,
+    "metrics": [
+        "ADE",
+        "FDE",
+        "XY trajectory disagreement",
+        "Maximum timestep disagreement"
+    ]
+}
