@@ -1,0 +1,22 @@
+{
+    "experiment": "Alpamayo V2",
+    "clips": 10,
+    "conditions": [
+        "baseline",
+        "gaussian_10",
+        "gaussian_5"
+    ],
+    "seeds": [
+        1,
+        2,
+        3,
+        42
+    ],
+    "inference_records": 120,
+    "timestep_records": 7680,
+    "inference_failures": 0,
+    "interpretation": {
+        "gaussian_degradation": "No statistically significant prediction degradation observed.",
+        "uncertainty": "Strong within-clip association with timestep prediction error; further validation required."
+    }
+}
